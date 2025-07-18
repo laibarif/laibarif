@@ -1,7 +1,7 @@
 Hi 👋 My name is Laiba Arif
 ===========================
 
-Software Engineer | Web Developer
+Full Stack Developer
 ---------------------------------
 
 I enjoy creating web applications that work well and feel intuitive, using React.js, Node.js, and PostgreSQL. My focus is on writing clean, efficient code that makes applications fast and reliable. 
